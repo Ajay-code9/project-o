@@ -1,0 +1,60 @@
+═══════════════════════════════════════════════════════════════
+  SEPJED LIFESCIENCE - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════
+
+✅ PROJECT STATUS: All files verified and ready!
+
+📂 PROJECT LOCATION:
+   C:\Users\Ajay\OneDrive\Desktop\Lifescience
+
+🚀 TO START THE PROJECT:
+
+   1. Open Terminal/PowerShell in this folder
+   
+   2. Run this command:
+      npm run dev
+   
+   3. Open your browser and go to:
+      http://localhost:5173
+
+═══════════════════════════════════════════════════════════════
+
+📋 PROJECT STRUCTURE:
+   ✅ All React components (12 files)
+   ✅ All configuration files
+   ✅ Dependencies installed (node_modules)
+   ✅ PostCSS config fixed (.cjs format)
+
+═══════════════════════════════════════════════════════════════
+
+🔧 IF YOU CAN'T OPEN THE PROJECT:
+
+   Option 1: Open in VS Code
+   - Open VS Code
+   - File → Open Folder
+   - Select: C:\Users\Ajay\OneDrive\Desktop\Lifescience
+
+   Option 2: Open in File Explorer
+   - Navigate to: C:\Users\Ajay\OneDrive\Desktop\Lifescience
+   - Right-click → Open with VS Code (or your IDE)
+
+   Option 3: Use Terminal
+   - Open PowerShell
+   - cd "C:\Users\Ajay\OneDrive\Desktop\Lifescience"
+   - code . (to open in VS Code)
+
+═══════════════════════════════════════════════════════════════
+
+🌐 AFTER STARTING:
+   - Server runs on: http://localhost:5173
+   - All pages available:
+     • Home (/)
+     • Products (/products)
+     • Cart (/cart)
+     • Payment (/payment)
+     • Invoice (/invoice)
+     • Admin (/admin)
+
+═══════════════════════════════════════════════════════════════
+
+
